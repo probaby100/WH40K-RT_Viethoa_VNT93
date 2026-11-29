@@ -1,0 +1,13 @@
+{
+  "Id": "VietHoa_100",
+  "DisplayName": "Việt Hóa Warhammer 40K: Rogue Trader - Bản 100% (Thuần Việt trọn vẹn - VNT93)",
+  "Author": "AI & VNT93",
+  "Version": "1.2.0",
+  "ManagerVersion": "0.23.0",
+  "Requirements": [],
+  "LoadAfter": [],
+  "AssemblyName": "VietHoa_100.dll",
+  "EntryMethod": "RogueTraderVietHoa100.Main.Load",
+  "HomePage": "",
+  "Repository": ""
+}
