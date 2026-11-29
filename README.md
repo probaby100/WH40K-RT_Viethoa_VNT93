@@ -59,8 +59,3 @@ Khi đang ở trong game (tại Menu chính hoặc bất kỳ lúc nào đang ch
 - **Unity Mod Manager (MIT License):** Bao gồm thư viện runtime **Unity Mod Manager** (`Copyright (c) 2018 newman55`, nguồn gốc: `https://github.com/newman55/unity-mod-manager`) đã được tùy biến giao diện tiếng Việt, tương thích `Code.dll` của *Rogue Trader* và tắt hoàn toàn kết nối mạng ngoại tuyến, phân phối hợp lệ theo **Giấy phép MIT** (kèm nguyên vẹn tệp `LICENSE` của `newman55` và `THIRD_PARTY_NOTICES.txt`).
 - **UnityDoorstop (CC0 / Public Domain):** Bao gồm thư viện nạp `winhttp.dll` từ dự án mã nguồn mở **UnityDoorstop** của **NeighTools** (`https://github.com/NeighTools/UnityDoorstop`).
 - **Harmony (MIT License) & dnlib (MIT License):** Bởi Andreas Pardeike (`pardeike/Harmony`) và `0xd4d/dnlib`.
-
-### Mẫu thông tin Credit để dán lên trang mô tả NexusMods (Description / Credits):
-> **Credits & Open-Source License Notice:**
-> - **Vietnamese Localization:** Translated with AI assistance, edited and curated by **VNT93** (100% Free Localization). C# mod source code and build instructions are included in `Tai_Lieu_Tra_Cuu/Ma_Nguon_CSharp/`.
-> - **Drop-in Runtime Loader (No `.exe` Executables / 100% Offline):** Includes **UnityDoorstop** (`winhttp.dll` by NeighTools, Public Domain / CC0) and a Vietnamese-localized runtime library of **Unity Mod Manager** by **newman55** (`https://github.com/newman55/unity-mod-manager`), distributed under the **MIT License** (original `LICENSE` and `THIRD_PARTY_NOTICES.txt` included). Contains zero `.exe` executables, zero nested archives, and zero external network/auto-update connections.
