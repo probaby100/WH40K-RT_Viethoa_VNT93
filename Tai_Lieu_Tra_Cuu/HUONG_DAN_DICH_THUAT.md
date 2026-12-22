@@ -1,5 +1,5 @@
 # HƯỚNG DẪN DỊCH THUẬT & CHUẨN HÓA KỸ THUẬT
-## Dự án Việt hóa *Warhammer 40,000: Rogue Trader* (Bản `1.6.1.514` — Base Game + DLC 1, 2, 3)
+## Dự án Việt hóa *Warhammer 40,000: Rogue Trader* (Bản `1.7.0.2260` — Base Game + DLC 1, 2, 3, 4 *Processional of the Damned*)
 
 Tài liệu này là **quy chuẩn bắt buộc** cho toàn bộ đội ngũ/agent dịch thuật, biên tập và kiểm thử bản Việt hóa cho hai phiên bản:
 - **`Dich 50`** (Việt hóa 50% thuật ngữ: câu văn/hội thoại/giải thích tiếng Việt trôi chảy, **giữ nguyên tên tiếng Anh** của các thuật ngữ tra cứu quan trọng như Class, Archetype, Origin, Skill, Talent, Ability, Vũ khí/Trang bị, Địa danh, Danh từ riêng 40K).
@@ -35,12 +35,12 @@ Mọi thuật ngữ chính thức đều phải tra từ **`THU_VIEN_THUAT_NGU.j
 
 | Nhóm nội dung | Quy tắc **`Dich 50`** (Cho người quen build guide tiếng Anh) | Quy tắc **`Dich 100`** (Việt hóa 100%, thân thiện người không biết tiếng Anh) |
 |---|---|---|
-| **1. Lớp nhân vật & Nguồn gốc**<br>(`Archetype`, `Origin`, `Homeworld`) | **Giữ nguyên tiếng Anh**: `Warrior`, `Officer`, `Operative`, `Soldier`, `Bladedancer`, `Overseer`, `Arch-Militant`, `Vanguard`, `Grand Strategist`, `Assassin`, `Bounty Hunter`, `Master Tactician`, `Executioner`, `Exemplar`, `Commissar`, `Astra Militarum Commander`, `Ministorum Priest`, `Navy Officer`, `Noble`, `Crime Lord`, `Sanctioned Psyker`, `Arbitrator`, `Voidborn`, `Forge World`... | **Việt hóa hoàn toàn** theo glossary: *Chiến binh*, *Sĩ quan*, *Đặc vụ*, *Xạ thủ*, *Vũ công Lưỡi kiếm*, *Đốc công*, *Chiến tướng*, *Tiên phong*, *Đại Chiến lược gia*, *Sát thủ*, *Thợ săn Tiền thưởng*, *Bậc thầy Chiến thuật*, *Đao phủ*, *Kỳ cựu*, *Chính ủy*, *Chỉ huy Astra Militarum*, *Giáo sĩ Ministorum*, *Sĩ quan Hải quân*, *Quý tộc*, *Trùm Tội phạm*, *Psyker Được chuẩn thuận*, *Thẩm phán Arbites*, *Con nhà Không gian*, *Thế giới Lò rèn*... |
+| **1. Lớp nhân vật & Nguồn gốc**<br>(`Archetype`, `Origin`, `Homeworld`) | **Giữ nguyên tiếng Anh**: `Warrior`, `Officer`, `Operative`, `Soldier`, `Bladedancer`, `Zealot` *(Tier 1 DLC 4)*, `Overseer`, `Arch-Militant`, `Vanguard`, `Grand Strategist`, `Assassin`, `Bounty Hunter`, `Master Tactician`, `Executioner`, `Exemplar`, `Commissar`, `Astra Militarum Commander`, `Ministorum Priest`, `Navy Officer`, `Noble`, `Crime Lord`, `Sanctioned Psyker`, `Arbitrator`, `Miraculist` *(DLC 4)*, `Voidborn`, `Forge World`... | **Việt hóa hoàn toàn** theo glossary: *Chiến binh*, *Sĩ quan*, *Đặc vụ*, *Xạ thủ*, *Vũ công Lưỡi kiếm*, *Cuồng Tín Đồ* *(Archetype Bậc 1 DLC 4 — tách biệt với `Tử vì đạo (Bậc 5)` của Conviction)*, *Đốc công*, *Chiến tướng*, *Tiên phong*, *Đại Chiến lược gia*, *Sát thủ*, *Thợ săn Tiền thưởng*, *Bậc thầy Chiến thuật*, *Đao phủ*, *Kỳ cựu*, *Chính ủy*, *Chỉ huy Astra Militarum*, *Giáo sĩ Ministorum*, *Sĩ quan Hải quân*, *Quý tộc*, *Trùm Tội phạm*, *Psyker Được chuẩn thuận*, *Thẩm phán Arbites*, *Sứ Giả Phép Màu* *(DLC 4)*, *Con nhà Không gian*, *Thế giới Lò rèn*... |
 | **2. Chỉ số & Kỹ năng**<br>(`Characteristics`, `Skills`, viết tắt) | **Giữ nguyên tiếng Anh & viết tắt**: `Weapon Skill (WS)`, `Ballistic Skill (BS)`, `Strength (STR)`, `Toughness (TGH)`, `Agility (AGI)`, `Intelligence (INT)`, `Perception (PER)`, `Willpower (WP)`, `Fellowship (FEL)`, `Athletics`, `Awareness`, `Carouse`, `Coercion`, `Commerce`, `Demolition`, `Logic`, `Lore (Imperium)`, `Lore (Warp)`, `Lore (Xenos)`, `Medicae`, `Persuasion`, `Tech-Use`. | **Việt hóa dễ hiểu** theo glossary: *Cận chiến (WS)*, *Xạ kích (BS)*, *Sức mạnh (STR)*, *Sức bền (TGH)*, *Nhanh nhẹn (AGI)*, *Trí tuệ (INT)*, *Nhận thức (PER)*, *Ý chí (WP)*, *Uy tín (FEL)*, *Thể lực*, *Cảnh giác*, *Chịu đòn*, *Đe dọa*, *Thương mại*, *Chất nổ*, *Logic*, *Kiến thức (Imperium / Warp / Xenos)*, *Y học*, *Thuyết phục*, *Công nghệ*. |
-| **3. Tên Chiêu thức, Talent, Buff** | **Giữ nguyên tên tiếng Anh** của Ability/Talent/Buff (đặc biệt trong tiêu đề và trong `{g|f:...}...{/g}`). Phần **mô tả cơ chế bên dưới dịch tiếng Việt sạch sẽ**. | **Việt hóa cả tên chiêu/talent lẫn mô tả** theo nguyên tắc rõ nghĩa, gọn (ví dụ: `Charge` → *Xung phong*, `Bring It Down!` → *Hạ gục nó!*, `Take Aim!` → *Ngắm bắn!*). |
-| **4. Cơ chế chiến đấu cốt lõi** | Giữ các từ khóa hệ thống hay tra: `Action Points (AP)`, `Movement Points (MP)`, `Attack of Opportunity`, `Momentum`, `Heroic Act`, `Desperate Measure`, `Veil Degradation`, `Perils of the Warp`, `Profit Factor`, `Dogmatic / Iconoclast / Heretical`, `Exploit`, `Lethality`, `Overpenetration`. Vẫn dịch các từ thông dụng trong câu (*damage* → sát thương, *armour* → giáp, *dodge* → né tránh, *parry* → đỡ đòn, *round* → vòng, *turn* → lượt). | Việt hóa toàn bộ từ khóa cơ chế theo glossary: *Điểm Hành động (AP)*, *Điểm Di chuyển (MP)*, *Đòn Đánh Cơ hội*, *Khí thế*, *Hành động Anh hùng*, *Nước cờ Tuyệt vọng*, *Suy thoái Bức màn*, *Hiểm họa từ Warp*, *Chỉ số Lợi nhuận*, *Giáo điều / Phá cách / Dị giáo*, *Điểm yếu*, *Độ chí mạng*, *Xuyên thấu*. |
-| **5. Vũ khí, Trang bị, Tàu chiến** | **Giữ nguyên tên mẫu/chủng loại đặc trưng** (`Bolter`, `Lasgun`, `Meltagun`, `Plasma Gun`, `Power Sword`, `Chainsword`, `Medikit`, `Stimm`, `Voidship`, `Macro-cannon`, `Lance`). Chỉ dịch bổ ngữ nếu cần cho tự nhiên. | **Việt hóa dễ đọc**, giữ âm gốc 40K đối với danh từ riêng thương hiệu (`Súng Bolter`, `Súng Laser`, `Súng Melta`, `Kiếm Năng lượng`, `Kiếm Xích`, `Bộ Cứu thương`, `Tàu Vũ trụ`, `Pháo Hạng nặng`, `Pháo Tia Lance`). |
-| **6. Địa danh, Phe phái & Danh từ 40K** | **Giữ nguyên tiếng Anh**: `Koronus Expanse`, `Footfall`, `Dargonus`, `Janus`, `Kiava Gamma`, `Commorragh`, `Epitaph`, `Imperium`, `Adeptus Mechanicus`, `Adeptus Arbites`, `Inquisition`, `Aeldari`, `Drukhari`, `Necron`, `Chaos`, `Warp / Immaterium`, `Servitor`, `Vox`, `Cogitator`, `Auspex`, `Dataslate`, `Warrant of Trade`, `Rogue Trader`, `Lord Captain`. | **Việt hóa thống nhất theo glossary**: `Khu vực Koronus`, `Cảng Footfall`, `Đế chế Imperium`, `Hội Kỹ thuật Mechanicus`, `Tòa án Arbites`, `Tòa Thẩm tra`, `Chứng thư Thương mại`, `Thương nhân Tự do`, `Lãnh chúa Thuyền trưởng` (hoặc giữ *Rogue Trader* kèm giải thích tùy khóa từ điển — xem chính xác trong `THU_VIEN_THUAT_NGU.json`!). |
+| **3. Tên Chiêu thức, Talent, Buff** | **Giữ nguyên tên tiếng Anh** của Ability/Talent/Buff (đặc biệt trong tiêu đề và trong `{g|f:...}...{/g}`). Phần **mô tả cơ chế bên dưới dịch tiếng Việt sạch sẽ**. | **Việt hóa cả tên chiêu/talent lẫn mô tả** theo nguyên tắc rõ nghĩa, gọn (ví dụ: `Charge` → *Xung phong*, `Bring It Down!` → *Hạ gục nó!*, `Take Aim!` → *Ngắm bắn!*, `Zealous Throw` → *Cú Ném Cuồng Tín*, `Cluster Shot` → *Bắn Chùm*). |
+| **4. Cơ chế chiến đấu cốt lõi** | Giữ các từ khóa hệ thống hay tra: `Action Points (AP)`, `Movement Points (MP)`, `Attack of Opportunity`, `Momentum`, `Heroic Act`, `Desperate Measure`, `Veil Degradation`, `Perils of the Warp`, `Profit Factor`, `Dogmatic / Iconoclast / Heretical`, `Exploit`, `Lethality`, `Overpenetration`, `Insanity` / `Kỹ năng Insanity`, `Halo` / `Halo Flare: Benediction & Malediction`, `Tenebral State`, `Projectile Redirection` *(DLC 4)*. Vẫn dịch các từ thông dụng trong câu (*damage* → sát thương, *armour* → giáp, *dodge* → né tránh, *parry* → đỡ đòn, *round* → vòng, *turn* → lượt). | Việt hóa toàn bộ từ khóa cơ chế theo glossary: *Điểm Hành động (AP)*, *Điểm Di chuyển (MP)*, *Đòn Đánh Cơ hội*, *Khí thế*, *Hành động Anh hùng*, *Nước cờ Tuyệt vọng*, *Suy thoái Bức màn*, *Hiểm họa từ Warp*, *Chỉ số Lợi nhuận*, *Giáo điều / Phá cách / Dị giáo*, *Điểm yếu*, *Độ chí mạng*, *Xuyên thấu*, *Điên Loạn / Kỹ năng Điên Loạn*, *Hào Quang / Bùng Nổ Hào Quang: Chúc Phúc & Nguyền Rủa*, *Trạng Thái U Ám*, *Đổi Hướng Đường Đạn* *(DLC 4)*. |
+| **5. Vũ khí, Trang bị, Tàu chiến** | **Giữ nguyên tên mẫu/chủng loại đặc trưng** (`Bolter`, `Lasgun`, `Meltagun`, `Plasma Gun`, `Power Sword`, `Chainsword`, `Grenade Launcher`, `Shimmershield`, `Medikit`, `Stimm`, `Voidship`, `Macro-cannon`, `Lance`). Chỉ dịch bổ ngữ nếu cần cho tự nhiên. | **Việt hóa dễ đọc**, giữ âm gốc 40K đối với danh từ riêng thương hiệu (`Súng Bolter`, `Súng Laser`, `Súng Melta`, `Kiếm Năng lượng`, `Kiếm Xích`, `Súng Phóng Lựu`, `Khiên Ánh Quang`, `Bộ Cứu thương`, `Tàu Vũ trụ`, `Pháo Hạng nặng`, `Pháo Tia Lance`). |
+| **6. Địa danh, Phe phái & Danh từ 40K** | **Giữ nguyên tiếng Anh**: `Koronus Expanse`, `Footfall`, `Dargonus`, `Janus`, `Kiava Gamma`, `Commorragh`, `Epitaph`, `Processional of the Damned`, `Ark Extremis`, `Teleportarium Halls`, `Imperium`, `God-Emperor`, `Adeptus Mechanicus`, `Adeptus Arbites`, `Inquisition`, `Aeldari`, `Drukhari`, `Necron`, `Chaos`, `Warp / Immaterium`, `Servitor`, `Vox`, `Cogitator`, `Auspex`, `Dataslate`, `Warrant of Trade`, `Rogue Trader`, `Lord Captain`. | **Việt hóa thống nhất theo glossary**: `Khu vực Koronus`, `Cảng Footfall`, `Đoàn Rước Kẻ Bị Nguyền` *(DLC 4)*, `Chiến hạm Ark Extremis`, `Đại sảnh Teleportarium`, `Đế chế Imperium`, `Thần Hoàng` *(cho `God-Emperor`, khác với `Hoàng Đế` cho `The Emperor`)*, `Hội Kỹ thuật Mechanicus`, `Tòa án Arbites`, `Tòa Thẩm tra`, `Chứng thư Thương mại`, `Thương nhân Tự do`, `Lãnh chúa Thuyền trưởng` (xem chính xác trong `THU_VIEN_THUAT_NGU.json`!). |
 | **7. Hội thoại & Cốt truyện** | **Dịch 100% sang tiếng Việt tự nhiên**, chỉ giữ danh xưng/tên riêng/tổ chức (`Lord Captain`, `Rogue Trader`, `Imperium`, `Inquisition`, `Warp`, `Servo-skull`, `Vox`...) như cách đọc giả quen lore tiếng Anh thường dùng. | **Dịch 100% sang tiếng Việt tự nhiên**, hạn chế tối đa chêm từ tiếng Anh trừ tên riêng nhân vật/hành tinh và danh từ bất khả dịch đã quy định trong `THU_VIEN_THUAT_NGU.json`. |
 
 ### Ví dụ đối chiếu song song `enGB` → `Dich 50` → `Dich 100`
@@ -99,11 +99,39 @@ Tiếng Anh chỉ có `you / I`, nhưng tiếng Việt và tiếng Nga (`ruRU`) 
 | **Uralon the Cruel** (Word Bearer Dark Apostle — Tuyến Heretic) | `ta` | `ngươi` / `Kẻ được Chọn` (`ты`) | `ngươi` / `Tông đồ` – `ta`/`tôi` | Khí chất cuồng bạo, sùng bái Chaos Undivided, trầm hùng như lời sấm truyền tà giáo. |
 | **Maive** (**DLC 2** — Hành tinh Thassera) | `tôi` / `em` (tùy ngữ cảnh hầu gái/quý tộc giả) | `{rt_mf|Ngài|Phu nhân}` / `Lãnh chúa` (`вы`) | `cô` / `em` – `tôi` / `ta` | Khi còn trong vỏ bọc người hầu/quý tộc hành tinh phong kiến: nhút nhát, giữ lễ; chú ý mạch truyện Thassera. |
 | **Vladaym Tocara the Liege** (Chúa tể Footfall) | `ta` / `tôi` | `Rogue Trader` / `{rt_mf|Ngài|Phu nhân}` (`вы` xã giao, đôi lúc `ты` kẻ cả) | `ông` / `Lãnh chúa Tocara` – `tôi` | Lão luyện, lọc lõi kiểu trùm cảng chợ đen nhưng biết cân đo quyền lực. |
-| **Hieronymus Doloroso** (Giám mục Drusian) | `tôi` / `bần đạo` (tránh dùng *bần đạo* kiểu tiên hiệp — dùng `tôi` hoặc `lão tăng`) | `{rt_mf|Ngài|Phu nhân}` / `con chiên` (`вы` hoặc `ты` bề trên tôn giáo) | `Đức cha` / `Giám mục` – `tôi` | Trầm ấm, uy nghi, nói năng thấm đẫm giáo lý Drusus. |
+| **Hieronymus Doloroso** (Giám mục Drusian) | `tôi` / `lão tăng` (tránh dùng *bần đạo* kiểu tiên hiệp) | `{rt_mf|Ngài|Phu nhân}` / `con chiên` (`вы` hoặc `ты` bề trên tôn giáo) | `Đức cha` / `Giám mục` – `tôi` | Trầm ấm, uy nghi, nói năng thấm đẫm giáo lý Drusus. |
 | **Prefect Inscribia Vultur & Marshal Gregoras Strachs** (**DLC 2**) | `tôi` | `Rogue Trader` / `{rt_mf|Ngài|Phu nhân}` (`вы`) | `Bà Prefect` / `Thống chế` – `tôi` | Lạnh lùng, máy móc kiểu quan liêu Administratum và kỷ luật sắt Arbites. |
 | **Izdrig Batoshski & Vedka Dunawski** (**DLC 3**) | `tôi` | `{rt_mf|Ngài|Phu nhân}` / `Lord Captain` (`вы` hoặc `ты` đồng ngũ) | `ông`/`bà`/`Đại tá`/`Thuyền trưởng` – `tôi` | Sĩ quan/lính kỳ cựu kẹt trong biến cố DLC 3; lời nói thực tế, căng thẳng sinh tồn. |
 | **Tervantias the Archmachinator & Muaran** | `ta` | `mon-keigh` / `elantach` / `vật thí nghiệm` (`ты`) | `ngươi` – `ta`/`tôi` | Tervantias điên loạn kiểu bác học Drukhari; Muaran cao ngạo lạnh lùng kiểu Farseer Aeldari. |
 | **Edge of Daybreak** (Chúa tể Biến chuyển — Tzeentch) | `ta` | `phàm nhân` / `ngươi` (`ты`) | `ngươi` – `ta` | Thì thầm cám dỗ, mập mờ, đa tầng nghĩa. |
+
+### 3.3b Dàn nhân vật DLC 4 (*Processional of the Damned*) — Ma trận Xưng hô Bắt buộc
+
+| Nhân vật (Giới tính / Phe) | Cách xưng (Self) | Cách gọi Rogue Trader (`ruRU` ref) | RT đáp lại | Giọng điệu & Lưu ý đặc biệt |
+|---|---|---|---|---|
+| **Stella** (Nữ / Miraculist Companion) | `tôi` | `người` và **`Người Bảo Hộ {name}`** (`Dich 100`) / **`Keeper {name}`** (`Dich 50`) | `cô` – `tôi` (chuẩn); hoặc `cô`/`ngươi` – `ta` ở lựa chọn Dogmatic/lạnh | Mẫn cảm, sùng tín pha nội tâm giằng xé; **khóa cứng** danh xưng `Người Bảo Hộ {name}` / `Keeper {name}`. |
+| **Aegis** (Nữ / Khía cạnh song hành của Stella) | `ta` | `ngươi` | `cô` – `tôi` (chuẩn); hoặc `cô`/`ngươi` – `ta` khi Dogmatic/căng thẳng | Uy nghiêm, quyết liệt, tách bạch rõ với giọng nhẹ nhõm đời thường của Stella. |
+| **Confessor Bernart Bhattis** (Nam / Cha Giải tội Ecclesiarchy) | `tôi` / `kẻ hèn` | `{rt_mf|Ngài|Phu nhân}` / `Rogue Trader` (`вы`) | `ông` / `Cha` – `tôi` | Già nua, thận trọng, mang nặng gánh trách nhiệm giám hộ Stella; giọng đạo mạo của giáo sĩ kỳ cựu. |
+| **Confessor Claudius** (Nam / Cha Giải tội Ecclesiarchy) | `tôi` | `Rogue Trader` / `{rt_mf|Ngài|Phu nhân}` (`вы`) | `ông` / `Cha` – `tôi` | Khiêm nhường, tận tâm chăm lo tín đồ trên vùng nghĩa địa tàu. |
+| **Lucius** (Nam / Corrupted Miraculist — Phản diện) | `ta` / `tôi` | `ngươi` hoặc `{rt_mf|Ngài|Phu nhân}` tùy thế đối đầu | `hắn` / `ngươi` – `ta`/`tôi` | Kiêu ngạo, cuồng vọng, giả tạo thánh thiện trước khi lộ bản chất tha hóa. |
+| **Inquisitor Sarianna de Karst** (Nữ / Ordo Malleus) | `tôi` / `ta` | `{rt_mf|Ngài|Phu nhân}` / `ngươi` (tùy ngữ cảnh hồi ức & nhật ký) | `bà` / `cô` / `Thẩm phán de Karst` – `tôi` | **Lưu ý giới tính Nữ**, thuộc Ordo Malleus; quyết đoán, mang bi kịch di sản liên quan tới Stella. |
+| **Weaver of Tapestries** (Nam / Boss — Herald of Tzeentch) | `ta` | `ngươi` / `phàm nhân` (`ты`) | `ngươi` – `ta` | Giọng quỷ quyệt, trêu ngươi bằng ẩn dụ dệt định mệnh của Tzeentch. |
+| **Metasurgeon** (Nam / Boss Genetor tại *Ark Extremis*) | `ta` / `đơn vị này` | `ngươi` (`ты`) | `ngươi` / `hắn` – `ta`/`tôi` | Tu sĩ Genetor tha hóa, ám ảnh phân tách xác thịt và thí nghiệm tàn nhẫn. |
+| **First Stitcher Libius & Keeper Awl (Stitcher)** (Nam / Giáo phái Khâu Vá) | Libius: `ta`; Keeper Awl: `tôi`/`kẻ hầu` | `ngươi` / `kẻ dẫn đường` (`Libius`); `{rt_mf|Ngài|Phu nhân}` (`Keeper Awl`) | `ngươi` / `hắn` – `ta`/`tôi` | Libius điềm tĩnh rợn người; Keeper Awl phục tùng nghi thức *Stitcher* méo mó. |
+| **Litanists: Ruth (`Ruthe`), Andris (`Andrys`), Teth (`Teph`)** (Nữ / Cư dân & Ứng viên Litanist) | `tôi` | `{rt_mf|Ngài|Phu nhân}` / `Rogue Trader` (`вы`) | `cô` / `bà` – `tôi` | Đều là **Nữ** (`enGB` hiển thị là `Ruthe`, `Andrys`, `Teph`). `Ruth` ăn nói bỗ bã, thẳng ruột ngựa tầng dưới; `Teth` điềm đạm kiểu y sư; `Andris` sùng tín, kiên định. |
+
+### 3.4 Quy tắc phân biệt `The Emperor` và `God-Emperor` (Bắt buộc)
+
+Nguyên tác tiếng Anh phân chia rất rõ sắc thái tôn giáo giữa **`The Emperor`** (trung tính, hành chính, pháp luật, đời thường hoặc từ nhân vật không đặt nặng tín ngưỡng) và **`God-Emperor`** (tôn sùng, cuồng tín, cầu nguyện — đặc biệt từ Sister Argenta, giới giáo sĩ Ecclesiarchy, kinh thánh Đế chế). Mọi chuỗi dịch bắt buộc tuân thủ **đối xứng 1-1** theo nguyên tác:
+
+| Nguyên tác (`enGB`) | **`Dich 100`** (Thuần Việt) | **`Dich 50`** (Giữ thuật ngữ tra cứu) | Ghi chú sắc thái & Ngoại lệ |
+|---|---|---|---|
+| **`The Emperor`** *(trung tính)* | **`Hoàng Đế`** | **`Hoàng Đế`** *(giữ nguyên tên chiêu/vật phẩm như `Word of the Emperor`, `Emperor's Tarot`)* | Tuyệt đối **không** tự ý thêm chữ *Thần* khi nguyên tác không có `God-`. |
+| **`The Emperor of Mankind`** | **`Hoàng Đế Nhân loại`** | **`Hoàng Đế`** / **`Hoàng Đế Nhân loại`** | Dùng khi nguyên tác ghi rõ `of Mankind` / `of Humanity`. |
+| **`God-Emperor`** *(tôn sùng)* | **`Thần Hoàng`** | **`God-Emperor`** | Bản 100% đồng nhất **100%** thành **`Thần Hoàng`** (không dùng `Thần Hoàng Đế`, `Thần-Hoàng Đế`, `Thần Đế`). Bản 50% giữ nguyên **`God-Emperor`** để người chơi dễ tra cứu, không tụt xuống `Hoàng Đế`. |
+| **`God-Emperor of Mankind` / `Humanity`** | **`Thần Hoàng Nhân loại`** | **`God-Emperor của Nhân loại`** | Chỉ thêm `Nhân loại` khi bản gốc thực sự có `of Mankind` / `of Humanity`. |
+| **`{g\|Encyclopedia:EmperorGlossary}God-Emperor{/g}`** | **`{g\|Encyclopedia:EmperorGlossary}Thần Hoàng{/g}`** | **`{g\|Encyclopedia:EmperorGlossary}God-Emperor{/g}`** | Luôn bám đúng chữ hiển thị bên trong thẻ gốc, **không** thay cứng bằng `Hoàng Đế Nhân loại`. |
+| **`Throne take me`** *(cảm thán)* | **`Lạy Ngai Vàng`** / **`Ngai Vàng chứng giám`** | **`Lạy Ngai Vàng`** / **`Ngai Vàng chứng giám`** | Không dịch thoát sang `Thần Hoàng`. |
 
 ---
 
@@ -147,40 +175,32 @@ Tuyệt đối **không dịch, không đổi chữ hoa/thường, không sửa 
 ### 4.5 Thẻ dẫn truyện & Rich-Text TextMeshPro (`<...>`)
 - **`{n}...{/n}`**: Dẫn truyện / mô tả hành động. Giữ cân bằng cặp `{n}` và `{/n}`. Lưu ý trong game dấu ngoặc kép thoại nằm ngoài `{n}...{/n}`, ví dụ: `{n}Abelard cau mày.{/n} "Tôi phản đối."`
 - **Rich-text HTML/TMP:** Bảo toàn nguyên vẹn toàn bộ cặp thẻ `<b>...</b>`, `<i>...</i>`, `<u>...</u>` (nhất là công thức `<u>(...)</u>`), `<indent=5%>...</indent>`, `<color=#...>...</color>`, `<size=...>...</size>`, `<link="...">...</link>`, `<uppercase>...</uppercase>`, `<align="...">...</align>`, `<nobr>...</nobr>`, `<alpha=...>`, `<br>`, `<sprite ...>`.
-- **Thẻ chữ góc nhọn nguyên văn (KHÔNG phải HTML):** Trong `enGB` có 2 chuỗi chứa chữ nghĩa dùng dấu `<>`: `<unknown>` (2 lần) và `<identifying>` (1 lần, máy/servitor nói chuyện — bản Tây Ban Nha dịch thành `<identificación>`, ta dịch `<đang nhận diện>` hoặc `<không rõ>` tương ứng).
+- **Thẻ chữ góc nhọn nguyên văn (KHÔNG phải HTML):** Trong `enGB` có 7 khóa chứa thẻ chữ nghĩa dùng dấu `<>` nguyên văn của Cogitator/máy (`<unknown>`, `<UnknownIndividual>`, `<THREAT IDENTIFIED>`, `<ARCHMAGOS VANE-418: ...>`, `<THREAT NOT IDENTIFIED>`, `<ACCESS DENIED>`, `<ERROR>`, `<identifying>`) — giữ cấu trúc `<...>` và dịch nội dung thông điệp bên trong theo ngữ cảnh máy móc tương ứng.
 
-### 4.6 Xử lý các chuỗi dị biệt từ nguồn gốc `enGB.json`
-1. **Chuỗi rỗng `""` (77 chuỗi):** Giữ nguyên `""`.
+### 4.6 Xử lý các chuỗi dị biệt từ nguồn gốc `enGB.json` (`v1.7.0.2260`)
+1. **Chuỗi rỗng `""`:** Nếu cả `enGB` và `ruRU` đều rỗng, giữ nguyên `""`. Nếu `enGB` rỗng nhưng `ruRU` có nội dung thực, **dịch trực tiếp từ `ruRU`**.
 2. **Ký tự Cyrillic lẫn trong chữ Latin ở bản gốc (lỗi bàn phím Dev Nga):** Ví dụ `Jaе` (chữ `е` Cyrillic), `abilitу` (`у` Cyrillic), `сonvulsion` (`с` Cyrillic), `ORD-037/ЗN` (`З` Cyrillic), `ТR-3` (`Т` Cyrillic). Khi dịch sang tiếng Việt, **chuẩn hóa thành chữ Latin sạch** (`Jae`, `ORD-037/3N`, `TR-3`).
-3. **Chuỗi `Placeholder` (573 chuỗi) hoặc chữ Nga sót lại ở `enGB` (khoảng ~30 chuỗi test/draft):**
-   - Nếu là chuỗi `[draft]` / `[test]` nội bộ thực sự không dùng trong gameplay: giữ nguyên marker `[draft]` hoặc dịch gọn nếu cần, **nhưng nếu chuỗi đó xuất hiện trong cây hội thoại/item thật của game mà `enGB` quên dịch (còn chữ Nga hoặc `Placeholder`), hãy tra trường `ruRU` / `dev` đi kèm trong batch để dịch chính xác sang tiếng Việt!**
+3. **Chuỗi `[draft]` / `[Draft]` / `[DRAFT]` hoặc chữ Nga sót lại ở `enGB`:**
+   - Nếu là marker `[draft]` trơn không có nội dung (`29c2d480-6d0f-4437-ad27-08ed58e364c8`, `e92d40d1-256f-406a-9b1e-58f098b665a4`), map về `""`.
+   - Với tất cả hội thoại, bark, quest, lore hoặc UI thật có tiền tố `[draft]` (kể cả chuỗi DLC 4 có chữ Nga dev summary trong `enGB`), **gỡ sạch tiền tố `[draft]`** và dịch tự nhiên theo `enGB` + `ruRU` trong context graph!
 4. **Chuỗi test bảng chữ cái (`5e0d07d2-9a14-43d8-b7d0-1fb7a3525d29`):** Giữ nguyên ký tự và `{}` để kiểm tra font.
-5. **Tên ngôn ngữ trong Menu Cài đặt (`5004433f-9b9d-435a-aa1f-ed2c0340d621`):** Bản gốc là `"Español"` → Đổi thành `"Tiếng Việt"` (tự động set bởi `validate_and_build.py`).
+5. **Tên ngôn ngữ trong Menu Cài đặt (`5004433f-9b9d-435a-aa1f-ed2c0340d621`):** Bản gốc là `"Español"` → Đổi thành `"Tiếng Việt"`.
 
 ---
 
-## 5. QUY TRÌNH DỊCH TUẦN TỰ LÔ 50 DÒNG + NGỮ CẢNH TRƯỢT 25 DÒNG
+## 5. QUY TRÌNH TRÍCH XUẤT NGỮ CẢNH, ĐÓNG GÓI MOD `v1.3.0` & KIỂM THỬ 7-GATE QA
 
-Để đảm bảo **xưng hô không bao giờ bị gãy, mạch hội thoại khớp 100% và không bao giờ dịch sót**, mọi worker dịch thuật phải tuân thủ đúng vòng lặp sau:
+Để đảm bảo **xưng hô không bao giờ bị gãy, mạch hội thoại khớp 100% và không bao giờ dịch sót**, toàn bộ quy trình cập nhật lên `v1.7.0.2260` (Mod `v1.3.0`) tuân thủ vòng lặp chuẩn sau:
 
-1. **KHÔNG BAO GIỜ lấy chuỗi rời rạc theo UUID ngẫu nhiên.** Mọi chuỗi đã được sắp xếp theo luồng (`stream`) theo đúng thứ tự duyệt cây hội thoại (DFS: `FirstCue` → `Continue` → `AnswersList` → `Answer` → `NextCue`) hoặc nhóm chức năng liền mạch (Encyclopedia, Class, Skill, Item, UI).
-2. **Bước 1 — Lấy lô kế tiếp (`<= 50` dòng):**
-   ```powershell
-   python _pipeline/scripts/batch_tools.py next --stream <stream_id> --out <batch_in.json>
-   ```
-   File JSON xuất ra luôn chứa:
-   - `context_before`: **Tối đa 25 dòng liền trước** trong cùng stream (gồm `enGB`, `ruRU`, `speaker`, `listener`, `chapter_area`, VÀ bản dịch **`vi_50` / `vi_100` đã chốt**!). **Đọc kỹ 25 dòng này trước khi đặt bút dịch dòng đầu tiên của lô mới** để bắt đúng xưng hô, tâm trạng, mạch câu trả lời!
-   - `items`: **Tối đa 50 dòng cần dịch**, kèm đầy đủ `speaker`, `speaker_gender`, `listener`, `parent_context`, `soulmark`, `skill_check`, `chapter_area`, `dich_50_mode` (`keep_name` / `translate`), `comment`, `ruRU`, `vo_event`.
-3. **Bước 2 — Dịch song song cả `vi_50` và `vi_100`:**
-   - Xuất file JSON kết quả gồm danh sách `[{"key": "<uuid>", "vi_50": "...", "vi_100": "..."}]`.
-   - Đối chiếu `THU_VIEN_THUAT_NGU.json` với mọi tên Class, Skill, Ability, Faction, Địa danh.
-4. **Bước 3 — Kiểm tra & Ghi nhận (`commit`):**
-   ```powershell
-   python _pipeline/scripts/batch_tools.py commit --stream <stream_id> --file <batch_out.json>
-   ```
-   Script sẽ **từ chối lưu** nếu vi phạm bất kỳ quy tắc nào (thiếu/dư key, >50 dòng, lệch ngoặc `{}`/`{g|}`/`{d|}`/`{n}`, lồng `{` trong `{mf|}`/`{rt_mf|}`, dùng 3 gạch `{mf|||}`, mất `{uip|}`/`{unit_stat|}`/`{0}`/biến combat, rỗng với câu có chữ, hoặc thẻ HTML sai).
-5. **Bước 4 — Đóng gói & Kiểm thử toàn bộ (`validate_and_build.py`):**
-   ```powershell
-   python _pipeline/scripts/validate_and_build.py --edition both
-   ```
-   Sinh ra `Dich 50\WH40KRT_Data\StreamingAssets\{Localization\esES.json, IntroductoryText.json}` và `Dich 100\WH40KRT_Data\StreamingAssets\{Localization\esES.json, IntroductoryText.json}` với chuẩn nhị phân **UTF-8 không BOM, xuống dòng CRLF, thụt lề 2 dấu cách, đúng 77.691 khóa theo thứ tự gốc**.
+1. **KHÔNG BAO GIỜ lấy chuỗi rời rạc theo UUID ngẫu nhiên.** Mọi chuỗi mới/sửa đổi được trích xuất kèm ngữ cảnh từ `blueprints-pack.bbp`, `blueprint.assets` (`node[0]`) và `*_mechanics.scenes` theo đúng thứ tự duyệt cây hội thoại (DFS: `FirstCue` → `Continue` → `AnswersList` → `Answer` → `NextCue`) hoặc nhóm chức năng liền mạch (Archetypes/Abilities, Items, Quests, UI/Encyclopedia).
+2. **Đọc ngữ cảnh trượt 25 dòng & dịch song song 2 bản (`VietHoa_100` & `VietHoa_50`):**
+   - Mỗi lô mang đầy đủ `speaker`, `speaker_gender`, `listener`, `area`, `ruRU` (để soi `вы`/`ты`), `{g|f:...}` tooltip metadata và cửa sổ `25` dòng liền trước.
+   - Đối chiếu `THU_VIEN_THUAT_NGU.json` với mọi tên Class/Archetype, Skill, Ability, Faction, Địa danh và ma trận xưng hô.
+3. **Đóng gói nhị phân & Cập nhật Phông chữ / Assembly (`Mod v1.3.0`):**
+   - Hợp nhất `77.552` chuỗi không đổi nguyên bản + `8.477` chuỗi thêm mới + `72` chuỗi cập nhật (lược bỏ `58` khóa cũ và giữ `9` khóa đã sạch Latin), sửa 4 lỗi markup gốc của Owlcat và đóng gói thành **`Viet_Hoa_UMM/Mods/VietHoa_100/Data/vi_strings.bin`** và **`Viet_Hoa_UMM/Mods/VietHoa_50/Data/vi_strings.bin`** (định dạng **`VIS1` v1 nén gzip**, khớp tuyệt đối **`86,110 / 86,110`** khóa theo đúng thứ tự `enGB.json` bản `1.7.0.2260`).
+   - Cập nhật **`fonts_pack.bin`** (`VIFN` v2) với đầy đủ **`54` bộ phông chữ SDFAA** (bổ sung `PaperFont_Glow` `2048×2048`, `416` ký tự, 12/12 nhóm dấu tiếng Việt) và biên dịch `VietHoa_100.dll` / `VietHoa_50.dll` bản **`v1.3.0`** tương thích cả Steam/GOG/Epic/Steam Deck Doorstop UMM và Xbox Game Pass PC (`OwlcatUnityModManager`).
+4. **Kiểm thử tự động 7-Gate QA (`0` lỗi trên toàn bộ `86,110` khóa của cả 2 gói):**
+   - Gate 1: Khớp `86,110 / 86,110` khóa & thứ tự, bảo toàn `77,552` chuỗi cũ, loại bỏ `58` khóa cũ.
+   - Gate 2: Khớp 100% thẻ `{0}`, `{uip|...}`, `{unit_stat|...}`, `{g|...}`, `{d|...}`, `{n}`, `{nc|...}`, `{rt_mf|...}`, `{mf|...}` và thẻ HTML/TMP (chặn lồng `{` trong `{mf|}`/`{rt_mf|}` và `{mf|||}`).
+   - Gate 3: Đồng nhất `The Emperor` (`Hoàng Đế`) vs `God-Emperor` (`Thần Hoàng` / `God-Emperor`), khóa thuật ngữ DLC 4 (`Cuồng Tín Đồ` vs `Tử vì đạo (Bậc 5)`, `Sứ Giả Phép Màu`, `Đoàn Rước Kẻ Bị Nguyền`, `Điên Loạn`, `Hào Quang`, `Trạng Thái U Ám`, `Súng Phóng Lựu`, `Khiên Ánh Quang`).
+   - Gate 4–7: Sạch MT calque & sạch `(Term)` trong `VietHoa_100` (trên `8,558` chuỗi mới/sửa), chuẩn UTF-8 NFC, `0` Cyrillic rò rỉ, `0` `[draft]` thừa, kiểm soát tỷ lệ độ dài thoại và nhất quán xưng hô xuyên suốt cây DFS (bao gồm ma trận Stella & Aegis).

@@ -655,6 +655,10 @@ namespace RogueTraderVietHoa100
                 {
                     return ResolveDefByName("ScreenFont");
                 }
+                if (cleanMatName.StartsWith("PaperFont_Glow", StringComparison.Ordinal))
+                {
+                    return ResolveDefByName("PaperFont_Glow");
+                }
                 if (cleanMatName.StartsWith("PaperFont_", StringComparison.Ordinal) ||
                     string.Equals(cleanMatName, "PaperFont", StringComparison.Ordinal))
                 {

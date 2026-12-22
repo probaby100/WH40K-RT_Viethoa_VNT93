@@ -1,12 +1,12 @@
-# Warhammer 40,000: Rogue Trader — Vietnamese Localization UMM Mod (`v1.2.0` Source Code)
+# Warhammer 40,000: Rogue Trader — Vietnamese Localization UMM Mod (`v1.3.0` Source Code)
 
 - **Author:** AI & VNT93 (100% Free Localization)
 - **License:** MIT License
-- **Target Engine:** Unity `6000.0.64f1` (*Warhammer 40,000: Rogue Trader* `1.6.x+`)
+- **Target Engine:** Unity `6000.0.64f1` (*Warhammer 40,000: Rogue Trader* `1.6.x–1.7.x+`, verified on `v1.7.0.2260` DLC4 *Processional of the Damned* — Steam, GOG, Epic Games, Xbox Game Pass PC, Steam Deck)
 
 ## Build Instructions (Windows / .NET Framework 4.x `csc.exe` or Roslyn `csc.exe`)
 
-1. Prerequisite DLL references from *Warhammer 40,000: Rogue Trader* (`WH40KRT_Data/Managed/`) and *Unity Mod Manager* (`WH40KRT_Data/Managed/UnityModManager/`):
+1. Prerequisite DLL references from *Warhammer 40,000: Rogue Trader* (`WH40KRT_Data/Managed/`) and Owlcat's built-in `OwlcatUnityModManager.zip` (`WH40KRT_Data/StreamingAssets/OwlcatUnityModManager.zip` — compiling against Owlcat's `UnityModManager.dll v0.0.0.0` + base game's `Managed/0Harmony.dll v2.2.2.0` ensures 100% compatibility with both **Xbox Game Pass PC** `OwlcatUnityModManager 0.25.0` and **Doorstop UMM `0.33.4.0`**):
    - `mscorlib.dll`, `netstandard.dll`, `System.dll`, `System.Core.dll`
    - `UnityEngine.CoreModule.dll`, `UnityEngine.ImageConversionModule.dll`, `UnityEngine.IMGUIModule.dll`, `UnityEngine.TextRenderingModule.dll`, `UnityEngine.TextCoreFontEngineModule.dll`, `UnityEngine.TextCoreTextEngineModule.dll`, `UnityEngine.UI.dll`, `UnityEngine.UIModule.dll`, `Unity.TextMeshPro.dll`
    - `UnityModManager.dll`, `0Harmony.dll`
@@ -15,8 +15,8 @@
 
 2. Compile `VietHoa_100.dll` (100% Vietnamese mode):
 ```powershell
-$Managed = "D:\Warhammer 40,000 Rogue Trader\WH40KRT_Data\Managed"
-$UMM     = "$Managed\UnityModManager"
+$Managed   = "D:\Warhammer 40,000 Rogue Trader\WH40KRT_Data\Managed"
+$OwlcatUMM = "C:\path\to\extracted\OwlcatUnityModManager\UnityModManager"
 @(
   '/nologo', '/target:library', '/nostdlib+', '/optimize+', '/warnaserror+', '/nowarn:1685', '/langversion:5',
   "/r:`"$Managed\mscorlib.dll`"", "/r:`"$Managed\netstandard.dll`"",
@@ -26,7 +26,7 @@ $UMM     = "$Managed\UnityModManager"
   "/r:`"$Managed\UnityEngine.TextCoreFontEngineModule.dll`"", "/r:`"$Managed\UnityEngine.TextCoreTextEngineModule.dll`"",
   "/r:`"$Managed\UnityEngine.UI.dll`"", "/r:`"$Managed\UnityEngine.UIModule.dll`"",
   "/r:`"$Managed\Unity.TextMeshPro.dll`"",
-  "/r:`"$UMM\UnityModManager.dll`"", "/r:`"$UMM\0Harmony.dll`"",
+  "/r:`"$OwlcatUMM\UnityModManager.dll`"", "/r:`"$Managed\0Harmony.dll`"",
   '/out:"VietHoa_100.dll"',
   '"ModConfig.cs"', '"LocalizationDatabase.cs"', '"FontPatcher.cs"',
   '"BootAndMenuHelper.cs"', '"HarmonyPatches.cs"', '"Main.cs"'

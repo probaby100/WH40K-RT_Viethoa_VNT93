@@ -1,21 +1,21 @@
 {
   "meta": {
     "game": "Warhammer 40,000: Rogue Trader",
-    "build": "1.6.1.514",
+    "build": "1.7.0.2260",
     "editions": {
       "dich_50": "Việt hóa tự nhiên câu văn/hội thoại, giữ nguyên tên tiếng Anh các thuật ngữ tra cứu (Classes, Origins, Skills, Abilities, Talents, Items, Locations, Danh từ 40K).",
       "dich_100": "Việt hóa 100% toàn phần bằng tiếng Việt tự nhiên, dễ hiểu với người Việt 20 tuổi, không rậm Hán-Việt."
     },
     "counts": {
-      "encyclopedia": 366,
-      "classes_archetypes_origins": 64,
+      "encyclopedia": 369,
+      "classes_archetypes_origins": 66,
       "skills_characteristics": 42,
       "factions_lore": 51,
-      "locations_planets_systems": 47,
-      "companions_npcs_titles": 34,
-      "weapons_gear_ship": 30,
-      "combat_mechanics": 29,
-      "top_abilities_talents": 107
+      "locations_planets_systems": 50,
+      "companions_npcs_titles": 46,
+      "weapons_gear_ship": 33,
+      "combat_mechanics": 35,
+      "top_abilities_talents": 131
     }
   },
   "encyclopedia": {
@@ -373,11 +373,11 @@
       "term_key": "Encyclopedia:Emperor",
       "encyclopedia_key": "Encyclopedia:Emperor",
       "english": "The Emperor of Mankind",
-      "dich_50": "Hoàng Đế (Emperor)",
+      "dich_50": "Hoàng Đế",
       "dich_100": "Hoàng Đế Nhân loại",
       "usage_count": 115,
       "pronoun_note": "",
-      "context_note": ""
+      "context_note": "Ngữ cảnh trung tính (The Emperor / The Emperor of Mankind). Phân biệt rạch ròi với God-Emperor (Bản 100%: Thần Hoàng | Bản 50%: God-Emperor)."
     },
     "Encyclopedia:AttackOfOpportunityFullGlossary": {
       "term_key": "Encyclopedia:AttackOfOpportunityFullGlossary",
@@ -1057,7 +1057,7 @@
       "dich_100": "Hoàng Đế Nhân loại",
       "usage_count": 37,
       "pronoun_note": "",
-      "context_note": ""
+      "context_note": "Nếu chữ hiển thị trong thẻ là God-Emperor thì Bản 100% dịch là Thần Hoàng, Bản 50% giữ nguyên God-Emperor."
     },
     "Encyclopedia:SpeedSpace": {
       "term_key": "Encyclopedia:SpeedSpace",
@@ -3678,6 +3678,36 @@
       "usage_count": 8,
       "pronoun_note": "",
       "context_note": "Bare tag {g|SoulmarkTypesGlossary}"
+    },
+    "Encyclopedia:Familiar": {
+      "term_key": "Encyclopedia:Familiar",
+      "encyclopedia_key": "Encyclopedia:Familiar",
+      "english": "Familiar",
+      "dich_50": "Familiar",
+      "dich_100": "Linh thú Đồng hành",
+      "usage_count": 4,
+      "pronoun_note": "",
+      "context_note": "DLC 4 / Overseer familiar (thực thể hoặc sinh vật triệu hồi đồng hành)"
+    },
+    "Encyclopedia:HiveWorldGlossary": {
+      "term_key": "Encyclopedia:HiveWorldGlossary",
+      "encyclopedia_key": "Encyclopedia:HiveWorldGlossary",
+      "english": "Hive World",
+      "dich_50": "Hive World",
+      "dich_100": "Thế giới Tổ ong",
+      "usage_count": 1,
+      "pronoun_note": "",
+      "context_note": "Thế giới Tổ ong đông đúc tầng lớp (thẻ bách khoa mới trong v1.7.0)"
+    },
+    "Encyclopedia:ProjectileRedirection": {
+      "term_key": "Encyclopedia:ProjectileRedirection",
+      "encyclopedia_key": "Encyclopedia:ProjectileRedirection",
+      "english": "Projectile Redirection",
+      "dich_50": "Projectile Redirection",
+      "dich_100": "Đổi Hướng Đường Đạn",
+      "usage_count": 3,
+      "pronoun_note": "",
+      "context_note": "Mục bách khoa mới DLC 4 cho cơ chế phản xạ đạn của Shimmershield"
     }
   },
   "classes_archetypes_origins": [
@@ -3863,7 +3893,7 @@
       "dich_50": "Zealot",
       "dich_100": "Tử vì đạo (Bậc 5)",
       "pronoun_note": "",
-      "context_note": "Conviction rank V"
+      "context_note": "Conviction rank V (phân biệt rõ với Zealot Tier 1 Archetype DLC4 = Cuồng Tín Đồ)"
     },
     {
       "term_key": "ArbitratorOccupation",
@@ -4192,6 +4222,22 @@
       "dich_100": "Chiến công Vĩ đại",
       "pronoun_note": "",
       "context_note": "Moment of Triumph option"
+    },
+    {
+      "term_key": "ZealotCareerPath",
+      "english": "Zealot (Tier 1 Archetype)",
+      "dich_50": "Zealot",
+      "dich_100": "Cuồng Tín Đồ",
+      "pronoun_note": "",
+      "context_note": "Tier 1 Archetype (DLC 4 — phân biệt với Conviction Bậc 5 SoulMarkTier5 = Tử vì đạo (Bậc 5))"
+    },
+    {
+      "term_key": "Miraculist_Occupation",
+      "english": "Miraculist",
+      "dich_50": "Miraculist",
+      "dich_100": "Sứ Giả Phép Màu",
+      "pronoun_note": "",
+      "context_note": "Origin / Vai trò độc nhất của Stella (DLC 4)"
     }
   ],
   "skills_characteristics": [
@@ -4543,11 +4589,11 @@
     },
     {
       "term_key": "EmperorOfMankind",
-      "english": "God-Emperor of Mankind",
-      "dich_50": "Hoàng Đế (God-Emperor)",
-      "dich_100": "Thần Hoàng Đế Nhân loại",
+      "english": "God-Emperor / God-Emperor of Mankind",
+      "dich_50": "God-Emperor",
+      "dich_100": "Thần Hoàng / Thần Hoàng Nhân loại",
       "pronoun_note": "",
-      "context_note": ""
+      "context_note": "Ngữ cảnh tôn sùng/cuồng tín (Sister Argenta, giáo sĩ, kinh nguyện). Bản 100% đồng nhất dùng 'Thần Hoàng' (không gạch nối, không thêm chữ 'Đế'); Bản 50% giữ nguyên 'God-Emperor' để tiện tra cứu. Phân biệt với 'The Emperor' = 'Hoàng Đế'."
     },
     {
       "term_key": "RogueTraderTitle",
@@ -5318,6 +5364,30 @@
       "dich_100": "Tiểu hành tinh",
       "pronoun_note": "",
       "context_note": "Space object"
+    },
+    {
+      "term_key": "ProcessionalOfTheDamned",
+      "english": "Processional of the Damned",
+      "dich_50": "Processional of the Damned",
+      "dich_100": "Đoàn Rước Kẻ Bị Nguyền",
+      "pronoun_note": "",
+      "context_note": "Vùng không gian nghĩa địa tàu trôi dạt trung tâm của DLC 4"
+    },
+    {
+      "term_key": "ArkExtremis",
+      "english": "Ark Extremis",
+      "dich_50": "Ark Extremis",
+      "dich_100": "Chiến hạm Ark Extremis",
+      "pronoun_note": "",
+      "context_note": "Tàu Genetor Adeptus Mechanicus bị tha hóa (DLC 4)"
+    },
+    {
+      "term_key": "TeleportariumHalls",
+      "english": "Teleportarium Halls",
+      "dich_50": "Teleportarium Halls",
+      "dich_100": "Đại sảnh Teleportarium",
+      "pronoun_note": "",
+      "context_note": "Khu vực cổ kỹ thuật của thuyền trưởng/Lucius (DLC 4)"
     }
   ],
   "companions_npcs_titles": [
@@ -5592,6 +5662,102 @@
       "dich_100": "Juvenna von Valancius",
       "pronoun_note": "Nhân vật ký ức/triển lãm (DLC 3)",
       "context_note": "DLC 3"
+    },
+    {
+      "term_key": "Stella",
+      "english": "Stella",
+      "dich_50": "Stella",
+      "dich_100": "Stella",
+      "pronoun_note": "Xưng 'tôi', gọi RT 'người' & 'Keeper {name}' (Bản 50) / 'Người Bảo Hộ {name}' (Bản 100); RT gọi 'cô'–'tôi' (hoặc 'cô'/'ngươi'–'ta' khi Dogmatic/lạnh)",
+      "context_note": "DLC 4 Miraculist Companion (Nữ)"
+    },
+    {
+      "term_key": "Aegis",
+      "english": "Aegis",
+      "dich_50": "Aegis",
+      "dich_100": "Aegis",
+      "pronoun_note": "Xưng 'ta', gọi RT 'ngươi'; RT gọi 'cô'–'tôi' (hoặc 'cô'/'ngươi'–'ta' khi Dogmatic/căng thẳng)",
+      "context_note": "DLC 4 Companion / Khía cạnh song hành của Stella (Nữ)"
+    },
+    {
+      "term_key": "BernartBhattis",
+      "english": "Confessor Bernart Bhattis",
+      "dich_50": "Confessor Bernart Bhattis",
+      "dich_100": "Cha Giải tội Bernart Bhattis",
+      "pronoun_note": "Xưng 'tôi'/'kẻ hèn', gọi RT '{rt_mf|Ngài|Phu nhân}'/'Rogue Trader' (ruRU: вы); RT gọi 'ông'/'Cha'",
+      "context_note": "DLC 4 Ecclesiarchy Confessor, người giám hộ Stella (Nam)"
+    },
+    {
+      "term_key": "Claudius",
+      "english": "Confessor Claudius",
+      "dich_50": "Confessor Claudius",
+      "dich_100": "Cha Giải tội Claudius",
+      "pronoun_note": "Xưng 'tôi', gọi RT 'Rogue Trader'/'{rt_mf|Ngài|Phu nhân}' (ruRU: вы)",
+      "context_note": "DLC 4 Confessor (Nam)"
+    },
+    {
+      "term_key": "Lucius",
+      "english": "Lucius",
+      "dich_50": "Lucius",
+      "dich_100": "Lucius",
+      "pronoun_note": "Xưng 'ta'/'tôi', gọi RT 'ngươi' hoặc '{rt_mf|Ngài|Phu nhân}' tùy thế đối đầu; RT gọi 'hắn'/'ngươi'",
+      "context_note": "DLC 4 Corrupted Miraculist / Antagonist (Nam)"
+    },
+    {
+      "term_key": "InquisitorDeKarst",
+      "english": "Inquisitor Sarianna de Karst",
+      "dich_50": "Inquisitor Sarianna de Karst",
+      "dich_100": "Thẩm phán Sarianna de Karst",
+      "pronoun_note": "Nhân vật nữ (Ordo Malleus); xưng hô chuẩn Thẩm phán Tòa Thẩm tra",
+      "context_note": "DLC 4 Inquisitor (Nữ, Ordo Malleus)"
+    },
+    {
+      "term_key": "WeaverOfTapestries",
+      "english": "Weaver of Tapestries",
+      "dich_50": "Weaver of Tapestries",
+      "dich_100": "Kẻ Dệt Gấm Thực Tại",
+      "pronoun_note": "Xưng 'ta', gọi RT 'ngươi'/'phàm nhân'; RT gọi 'ngươi'",
+      "context_note": "DLC 4 Boss / Herald of Tzeentch (Nam)"
+    },
+    {
+      "term_key": "Metasurgeon",
+      "english": "Metasurgeon",
+      "dich_50": "Metasurgeon",
+      "dich_100": "Đại Phẫu Thuật Sư",
+      "pronoun_note": "Xưng 'ta'/'đơn vị này', gọi RT 'ngươi'; RT gọi 'ngươi'/'hắn'",
+      "context_note": "DLC 4 Apostate Genetor Boss tại Ark Extremis (Nam)"
+    },
+    {
+      "term_key": "StitcherLibiusAwl",
+      "english": "First Stitcher Libius & Keeper Awl (Stitcher)",
+      "dich_50": "First Stitcher Libius / Keeper Awl",
+      "dich_100": "Đệ Nhất Khâu Sư Libius / Người Giữ Dùi Awl",
+      "pronoun_note": "Libius (Nam): 'ta'–'ngươi'/'kẻ dẫn đường'; Keeper Awl (Nam): 'tôi'/'kẻ hầu'",
+      "context_note": "DLC 4 Cultists Ruins — Stitcher faction"
+    },
+    {
+      "term_key": "LitanistRuth",
+      "english": "Ruth (Ruthe)",
+      "dich_50": "Ruth (Ruthe)",
+      "dich_100": "Ruth (Ruthe)",
+      "pronoun_note": "Xưng 'tôi', gọi RT '{rt_mf|Ngài|Phu nhân}'/'Rogue Trader' (bỗ bã); RT gọi 'cô'",
+      "context_note": "DLC 4 Litanist (Nữ — enGB: Ruthe)"
+    },
+    {
+      "term_key": "LitanistAndris",
+      "english": "Andris (Andrys)",
+      "dich_50": "Andris (Andrys)",
+      "dich_100": "Andris (Andrys)",
+      "pronoun_note": "Xưng 'tôi', gọi RT '{rt_mf|Ngài|Phu nhân}'/'Rogue Trader'; RT gọi 'cô'",
+      "context_note": "DLC 4 Litanist (Nữ — enGB: Andrys)"
+    },
+    {
+      "term_key": "LitanistTeth",
+      "english": "Teth (Teph)",
+      "dich_50": "Teth (Teph)",
+      "dich_100": "Teth (Teph)",
+      "pronoun_note": "Xưng 'tôi', gọi RT '{rt_mf|Ngài|Phu nhân}'; RT gọi 'cô'/'bà'",
+      "context_note": "DLC 4 Healer & Litanist (Nữ — enGB: Teph)"
     }
   ],
   "weapons_gear_ship": [
@@ -5834,6 +6000,30 @@
       "dich_100": "Ống phóng ngư lôi",
       "pronoun_note": "",
       "context_note": "Voidship"
+    },
+    {
+      "term_key": "Weapon_GrenadeLauncher",
+      "english": "Grenade Launcher",
+      "dich_50": "Grenade Launcher",
+      "dich_100": "Súng Phóng Lựu",
+      "pronoun_note": "",
+      "context_note": "Chủng loại vũ khí mới DLC 4 (kèm kỹ năng Cluster Shot)"
+    },
+    {
+      "term_key": "Gear_Shimmershield",
+      "english": "Shimmershield",
+      "dich_50": "Shimmershield",
+      "dich_100": "Khiên Ánh Quang",
+      "pronoun_note": "",
+      "context_note": "Trang bị trường năng lượng làm lệch đường đạn (DLC 4)"
+    },
+    {
+      "term_key": "Ship_UnendingChoirLance",
+      "english": "\"Unending Choir\" Lance Battery",
+      "dich_50": "\"Unending Choir\" Lance Battery",
+      "dich_100": "Pháo Tia Lance \"Đoàn Hát Bất Tận\"",
+      "pronoun_note": "",
+      "context_note": "Voidship Lance weapon (DLC 4)"
     }
   ],
   "combat_mechanics": [
@@ -6068,6 +6258,54 @@
       "dich_100": "Chấn thương nặng",
       "pronoun_note": "",
       "context_note": ""
+    },
+    {
+      "term_key": "Mech_Insanity",
+      "english": "Insanity / Insanity Abilities",
+      "dich_50": "Insanity / Kỹ năng Insanity",
+      "dich_100": "Điên Loạn / Kỹ năng Điên Loạn",
+      "pronoun_note": "",
+      "context_note": "Cơ chế cốt lõi DLC 4 (thanh tích tụ Điên Loạn và kỹ năng đặc trưng của từng đồng hành)"
+    },
+    {
+      "term_key": "Mech_Halo",
+      "english": "Halo",
+      "dich_50": "Halo",
+      "dich_100": "Hào Quang",
+      "pronoun_note": "",
+      "context_note": "Nội tại vùng hào quang của Miraculist (DLC 4)"
+    },
+    {
+      "term_key": "Mech_HaloAffinity",
+      "english": "Halo Affinity",
+      "dich_50": "Halo Affinity",
+      "dich_100": "Tương Tính Hào Quang",
+      "pronoun_note": "",
+      "context_note": "4 trạng thái Hào Quang: Blazing, Purifying, Prophetic, Distorted (DLC 4)"
+    },
+    {
+      "term_key": "Mech_HaloFlare",
+      "english": "Halo Flare: Benediction & Malediction",
+      "dich_50": "Halo Flare: Benediction & Malediction",
+      "dich_100": "Bùng Nổ Hào Quang: Chúc Phúc & Nguyền Rủa",
+      "pronoun_note": "",
+      "context_note": "Kỹ năng kích hoạt Hào Quang của Miraculist tiêu hao máu (DLC 4)"
+    },
+    {
+      "term_key": "Mech_TenebralState",
+      "english": "Tenebral State",
+      "dich_50": "Tenebral State",
+      "dich_100": "Trạng Thái U Ám",
+      "pronoun_note": "",
+      "context_note": "Trạng thái chuyển hóa bóng tối đặc trưng của Stella (DLC 4)"
+    },
+    {
+      "term_key": "Mech_ProjectileRedirection",
+      "english": "Projectile Redirection",
+      "dich_50": "Projectile Redirection",
+      "dich_100": "Đổi Hướng Đường Đạn",
+      "pronoun_note": "",
+      "context_note": "Cơ chế làm lệch đường đạn của trang bị Shimmershield (DLC 4)"
     }
   ],
   "top_abilities_talents": [
@@ -6926,6 +7164,198 @@
       "dich_100": "Báo ứng Tất yếu",
       "pronoun_note": "",
       "context_note": "High-frequency {g|f:dffbc4538c8f4571b56ffb0b9c93e5c3} ability/talent/buff"
+    },
+    {
+      "term_key": "f:08082ac19aad440e846d629c2e05bc92",
+      "english": "Miraculist",
+      "dich_50": "Miraculist",
+      "dich_100": "Sứ Giả Phép Màu",
+      "pronoun_note": "",
+      "context_note": "DLC 4 {g|f:...} Miraculist Occupation"
+    },
+    {
+      "term_key": "f:51ce592ee4bb4ee9841625b85e70bd68",
+      "english": "Halo",
+      "dich_50": "Halo",
+      "dich_100": "Hào Quang",
+      "pronoun_note": "",
+      "context_note": "DLC 4 {g|f:...} Miraculist Innate Passive"
+    },
+    {
+      "term_key": "f:25ad946b76504c7c9636bf090604b013",
+      "english": "Halo Affinity",
+      "dich_50": "Halo Affinity",
+      "dich_100": "Tương Tính Hào Quang",
+      "pronoun_note": "",
+      "context_note": "DLC 4 {g|f:...} Miraculist Affinity"
+    },
+    {
+      "term_key": "f:c00ac521d3804e03b9e97c108e572c79",
+      "english": "Halo Flare",
+      "dich_50": "Halo Flare",
+      "dich_100": "Bùng Nổ Hào Quang",
+      "pronoun_note": "",
+      "context_note": "DLC 4 {g|f:...} Miraculist Ability"
+    },
+    {
+      "term_key": "f:0a082390814b4300b9478b8d05ebc933",
+      "english": "Halo Flare: Benediction",
+      "dich_50": "Halo Flare: Benediction",
+      "dich_100": "Bùng Nổ Hào Quang: Chúc Phúc",
+      "pronoun_note": "",
+      "context_note": "DLC 4 {g|f:...} Miraculist Positive Flare"
+    },
+    {
+      "term_key": "f:8340e5103ce546308c4c3ec60126a2a2",
+      "english": "Halo Flare: Malediction",
+      "dich_50": "Halo Flare: Malediction",
+      "dich_100": "Bùng Nổ Hào Quang: Nguyền Rủa",
+      "pronoun_note": "",
+      "context_note": "DLC 4 {g|f:...} Miraculist Negative Flare"
+    },
+    {
+      "term_key": "f:a295984819cf4810941db2a426d06c78",
+      "english": "Blazing Halo",
+      "dich_50": "Blazing Halo",
+      "dich_100": "Hào Quang Rực Cháy",
+      "pronoun_note": "",
+      "context_note": "DLC 4 {g|f:...} Pyromancy Halo Buff"
+    },
+    {
+      "term_key": "f:ee88a32e9c8b435bbbb59a13d6661d00",
+      "english": "Purifying Halo",
+      "dich_50": "Purifying Halo",
+      "dich_100": "Hào Quang Thanh Tẩy",
+      "pronoun_note": "",
+      "context_note": "DLC 4 {g|f:...} Sanctic Halo Buff"
+    },
+    {
+      "term_key": "f:3a62b115027b40ea952f5d4289dbf10c",
+      "english": "Prophetic Halo",
+      "dich_50": "Prophetic Halo",
+      "dich_100": "Hào Quang Tiên Tri",
+      "pronoun_note": "",
+      "context_note": "DLC 4 {g|f:...} Divination Halo Buff"
+    },
+    {
+      "term_key": "f:d61cd0eca2654a31a6188e74594a313e",
+      "english": "Distorted Halo",
+      "dich_50": "Distorted Halo",
+      "dich_100": "Hào Quang Méo Mó",
+      "pronoun_note": "",
+      "context_note": "DLC 4 {g|f:...} Warp Halo Buff"
+    },
+    {
+      "term_key": "f:395fe5b2fb2240759daa7c84cbcc753c",
+      "english": "Halo-Touched",
+      "dich_50": "Halo-Touched",
+      "dich_100": "Chạm Ánh Hào Quang",
+      "pronoun_note": "",
+      "context_note": "DLC 4 {g|f:...} Halo Buff"
+    },
+    {
+      "term_key": "f:53da287e9101424fa65b564370b6ea44",
+      "english": "Tenebral State",
+      "dich_50": "Tenebral State",
+      "dich_100": "Trạng Thái U Ám",
+      "pronoun_note": "",
+      "context_note": "DLC 4 {g|f:...} Stella State Buff"
+    },
+    {
+      "term_key": "f:f308cd0764774f91bbb3fda1aefbe217",
+      "english": "Alternodextrous",
+      "dich_50": "Alternodextrous",
+      "dich_100": "Thuận Song Thủ",
+      "pronoun_note": "",
+      "context_note": "DLC 4 {g|f:...} Stella Feature"
+    },
+    {
+      "term_key": "f:e68ac4d106ab4202bcc9f518cbb3b4f2",
+      "english": "Zealous Throw",
+      "dich_50": "Zealous Throw",
+      "dich_100": "Cú Ném Cuồng Tín",
+      "pronoun_note": "",
+      "context_note": "DLC 4 {g|f:...} Zealot Keystone Ability"
+    },
+    {
+      "term_key": "f:4ca34993d30e42589dd6a49fc33ff253",
+      "english": "Thunderous Echo",
+      "dich_50": "Thunderous Echo",
+      "dich_100": "Tiếng Vang Sấm Sét",
+      "pronoun_note": "",
+      "context_note": "DLC 4 {g|f:...} Zealot Keystone Feature"
+    },
+    {
+      "term_key": "f:bde9511b428c4cd9bae433520ee74848",
+      "english": "Ardour",
+      "dich_50": "Ardour",
+      "dich_100": "Nhiệt Huyết Đức Tin",
+      "pronoun_note": "",
+      "context_note": "DLC 4 {g|f:...} Zealot Ability"
+    },
+    {
+      "term_key": "f:1de6126f0cfc404691f49f43d19cc22f",
+      "english": "Shockwave",
+      "dich_50": "Shockwave",
+      "dich_100": "Sóng Xung Kích",
+      "pronoun_note": "",
+      "context_note": "DLC 4 {g|f:...} Zealot Ability"
+    },
+    {
+      "term_key": "f:bf7ae08a8fdf4132ada27388339fcf89",
+      "english": "Chain Sweep",
+      "dich_50": "Chain Sweep",
+      "dich_100": "Quét Xích",
+      "pronoun_note": "",
+      "context_note": "DLC 4 {g|f:...} Zealot Ability"
+    },
+    {
+      "term_key": "f:83ba6c3c742242889a5e7e466f0fe5d5",
+      "english": "Come and Be Judged!",
+      "dich_50": "Come and Be Judged!",
+      "dich_100": "Hãy Tới Chịu Phán Xét!",
+      "pronoun_note": "",
+      "context_note": "DLC 4 {g|f:...} Zealot Ability"
+    },
+    {
+      "term_key": "f:9fd4fbefb64d41e194245fd940cc13d9",
+      "english": "Focused Throw",
+      "dich_50": "Focused Throw",
+      "dich_100": "Ném Tập Trung",
+      "pronoun_note": "",
+      "context_note": "DLC 4 {g|f:...} Zealot Ability"
+    },
+    {
+      "term_key": "f:0994bb2bd5a942de8df25e8476ecf73e",
+      "english": "Shattering",
+      "dich_50": "Shattering",
+      "dich_100": "Phá Vỡ",
+      "pronoun_note": "",
+      "context_note": "DLC 4 {g|f:...} Zealot Ability"
+    },
+    {
+      "term_key": "f:21dd10b43e19444ca95969a500d6571a",
+      "english": "Cluster Shot",
+      "dich_50": "Cluster Shot",
+      "dich_100": "Bắn Chùm",
+      "pronoun_note": "",
+      "context_note": "DLC 4 {g|f:...} Grenade Launcher Ability"
+    },
+    {
+      "term_key": "f:80cf425b5ab24bdcb93a49b27d1543c5",
+      "english": "Reverberation",
+      "dich_50": "Reverberation",
+      "dich_100": "Âm Vang Cộng Hưởng",
+      "pronoun_note": "",
+      "context_note": "DLC 4 {g|f:...} Unending Choir Lance Buff"
+    },
+    {
+      "term_key": "f:d700cb52455249ffa88e2d39c4c31ec1",
+      "english": "Unliving",
+      "dich_50": "Unliving",
+      "dich_100": "Xác Bất Tử",
+      "pronoun_note": "",
+      "context_note": "DLC 4 {g|f:...} Kibellah Insanity Enemy Buff"
     }
   ]
 }

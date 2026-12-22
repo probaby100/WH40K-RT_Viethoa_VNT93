@@ -13,8 +13,8 @@ using UnityModManagerNet;
 [assembly: AssemblyProduct("Warhammer 40,000: Rogue Trader Vietnamese Localization 100% UMM Mod")]
 #endif
 [assembly: AssemblyCopyright("Dich boi AI - Hieu chinh boi VNT93 (Free Localization)")]
-[assembly: AssemblyVersion("1.2.0.0")]
-[assembly: AssemblyFileVersion("1.2.0.0")]
+[assembly: AssemblyVersion("1.3.0.0")]
+[assembly: AssemblyFileVersion("1.3.0.0")]
 
 #if VIETHOA_50
 namespace RogueTraderVietHoa50
@@ -35,6 +35,26 @@ namespace RogueTraderVietHoa100
         public static bool IsFontOwner;
         private static bool s_CoreInitialized;
 
+        private static bool IsInitialBootSession()
+        {
+            try
+            {
+                if (Time.frameCount <= 5)
+                {
+                    return true;
+                }
+                Scene active = SceneManager.GetActiveScene();
+                string sname = active.IsValid() ? (active.name ?? string.Empty) : string.Empty;
+                return sname.Length == 0
+                    || sname.IndexOf("Start", StringComparison.OrdinalIgnoreCase) >= 0
+                    || sname.IndexOf("Splash", StringComparison.OrdinalIgnoreCase) >= 0;
+            }
+            catch
+            {
+                return Time.frameCount <= 5;
+            }
+        }
+
         public static bool Load(UnityModManager.ModEntry modEntry)
         {
             ModEntry = modEntry;
@@ -47,6 +67,7 @@ namespace RogueTraderVietHoa100
             try
             {
                 UnityModManager.ModEntry peer = UnityModManager.FindMod(ModConstants.PeerId);
+                bool isBoot = IsInitialBootSession();
 
 #if !VIETHOA_50
                 if (modEntry.Enabled && peer != null && peer.Enabled && !peer.Active)
@@ -54,7 +75,7 @@ namespace RogueTraderVietHoa100
                     peer.Enabled = false;
                 }
 #else
-                if (modEntry.Enabled && peer != null && peer.Active && Time.frameCount <= 5)
+                if (modEntry.Enabled && peer != null && peer.Enabled && isBoot)
                 {
                     modEntry.Enabled = false;
                     IsModEnabled = false;
@@ -68,13 +89,13 @@ namespace RogueTraderVietHoa100
                     IsModEnabled = true;
                     EnsureCoreInitialized();
                     BootAndMenuHelper.ScanAndApplyBootLogo();
-                    if (Time.frameCount > 5)
+                    if (!isBoot)
                     {
                         BootAndMenuHelper.RefreshLiveUI();
                     }
                     else
                     {
-                        InvokeSharedFontPatch(false);
+                        InvokeSharedFontPatch(Time.frameCount > 5);
                     }
                 }
                 else
@@ -149,7 +170,7 @@ namespace RogueTraderVietHoa100
             SceneManager.sceneLoaded += OnSceneLoaded;
 
             s_CoreInitialized = true;
-            Log("Initialized " + ModConstants.SelfId + " v1.2.0 (AI & VNT93)!");
+            Log("Initialized " + ModConstants.SelfId + " v1.3.0 (AI & VNT93)!");
         }
 
         private static int GetSharedFontCount()
@@ -262,8 +283,9 @@ namespace RogueTraderVietHoa100
             GUILayout.Space(4f);
             int fontCount = GetSharedFontCount();
             GUILayout.Label(string.Format(
-                "Trạng thái dữ liệu: Đã nạp <b>{0:N0}</b> chuỗi dịch | Đã đồng bộ <b>{1}/53</b> bộ phông SDFAA tiếng Việt",
+                "Trạng thái dữ liệu: Đã nạp <b>{0:N0}</b> chuỗi dịch | Đã đồng bộ <b>{1}/{2}</b> bộ phông SDFAA tiếng Việt",
                 LocalizationDatabase.LoadedCount,
+                fontCount,
                 fontCount
             ));
             GUILayout.EndVertical();
