@@ -1,7 +1,7 @@
 # Việt Hóa Warhammer 40,000: Rogue Trader
 
 <p align="center">
-  <img src="Hướng%20dẫn/Media/Gioi_Thieu_Viet_Hoa_Rogue_Trader_v1.7.0.png" alt="Việt Hóa Warhammer 40,000: Rogue Trader" width="100%">
+  <img src="Hướng%20dẫn/Media/WH40K_RT_VietHoa_Banner.png" alt="Việt Hóa Warhammer 40,000: Rogue Trader (VNT93)" width="100%">
 </p>
 
 <p align="center">
@@ -101,7 +101,8 @@
     ├── THU_VIEN_THUAT_NGU.json                        # Từ điển thuật ngữ chuẩn hóa dạng JSON
     ├── HUONG_DAN_DICH_THUAT.md                        # Quy chuẩn văn phong & dịch thuật Warhammer 40K
     ├── Ma_Nguon_CSharp/                               # Mã nguồn mở C# kèm hướng dẫn biên dịch (BUILD.md)
-    └── Media/                                         # Ảnh giới thiệu bản Việt hóa (1920×1080)
+    └── Media/
+        └── WH40K_RT_VietHoa_Banner.png                # Ảnh giới thiệu tối giản (1300×372) cho GitHub
 ```
 
 ---
