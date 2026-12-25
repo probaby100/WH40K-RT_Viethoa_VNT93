@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Config xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Name="Warhammer 40,000: Rogue Trader">
+  <Folder>Warhammer 40000 Rogue Trader</Folder>
+  <ModsDirectory>Mods</ModsDirectory>
+  <ModInfo>Info.json</ModInfo>
+  <EntryPoint>[UnityEngine.UIModule.dll]UnityEngine.Canvas.ctor:Before</EntryPoint>
+  <StartingPoint>[Code.dll]Kingmaker.GameStarter.Awake:Before</StartingPoint>
+  <UIStartingPoint>[Code.dll]Kingmaker.GameStarter.UnloadStarterScene:Before</UIStartingPoint>
+  <GameExe>WH40KRT.exe</GameExe>
+  <MinimalManagerVersion>0.23.0</MinimalManagerVersion>
+</Config>
