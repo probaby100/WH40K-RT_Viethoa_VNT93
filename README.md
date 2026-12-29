@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v1.7.0.2260.2-2ea44f?style=flat-square" alt="Phiên bản: v1.7.0.2260.2">
+  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v1.7.0.2260.3-2ea44f?style=flat-square" alt="Phiên bản: v1.7.0.2260.3">
   <img src="https://img.shields.io/badge/T%C6%B0%C6%A1ng%20th%C3%ADch-v1.6.x%E2%80%931.7.0.2260%20%2B%204%20DLC-0969da?style=flat-square" alt="Tương thích: v1.6.x–1.7.0.2260 + 4 DLC">
   <img src="https://img.shields.io/badge/%C4%90%E1%BB%99%20ph%E1%BB%A7-100%25%20%2886.110%20chu%E1%BB%97i%29-8250df?style=flat-square" alt="Độ phủ: 100% (86.110 chuỗi)">
   <img src="https://img.shields.io/badge/An%20to%C3%A0n-0%20.exe%20%E2%80%A2%20Kh%C3%B4ng%20s%E1%BB%ADa%20t%E1%BB%87p%20g%E1%BB%91c-1f883d?style=flat-square" alt="An toàn: 0 .exe • Không sửa tệp gốc">
@@ -126,6 +126,9 @@
 <details open>
 <summary><b>📝 Nhật ký cập nhật (Changelog)</b></summary>
 
+- **`v1.7.0.2260.3 / v1.3.2` (29/12/2026):**
+  - Tổng rà soát chuyên sâu **16 lăng kính xưng hô, giới tính, số nhiều & quan hệ gia tộc** (`/VNT93-sua-loi-xung-ho`) nối trực tiếp `83.248` tệp hệ thống `.jbp` (`20.270` ghi chú ngữ cảnh Owlcat) và 5 gói ngôn ngữ gốc (`EN/DE/RU/JP/ZH`) trên toàn bộ `86.110` chuỗi.
+  - Chuẩn hóa **`510` chuỗi hội thoại & thoại dạo** trên cả `Bản Dịch 100%` và `Bản Dịch 50%` (xóa bỏ triệt để xung đột đại từ nội dòng `tôi/chúng tôi + ngươi`, tách bạch sắc thái Rogue Trader `ta – ngươi` áp chế vs `tôi – anh/cô/ông/bà` xã giao, sửa lỗi gọi nhầm giới tính trong Party Banter và đồng bộ `100%` đại từ giữa hai phiên bản).
 - **`v1.7.0.2260.2 / v1.3.1` (25/12/2026):**
   - Dịch lại toàn bộ **`25.822` chuỗi** của `32` tác nhân từng chạm/cận trần ngữ cảnh theo kiến trúc `O(1)` 3 làn không tích lũy (`1.579` micro-batch độc lập trên *Gemini 4 Neon Extra High*), áp dụng trọn vẹn chuẩn văn phong & chống dịch máy Layer 1 + hồ sơ *Warhammer 40,000* Layer 2.
   - Quét sạch `667` chuỗi tồn đọng văn phong dịch máy/Hán-Việt cổ/dẫn truyện trên phần còn lại của game — đạt **`0` lỗi** trên toàn bộ `86.110 × 2` chuỗi (`VI100` `1.090×`, `VI50` `1.074×`).
